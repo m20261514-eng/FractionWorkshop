@@ -1,0 +1,5 @@
+node_modules/
+.tools/
+dist/
+check.png
+*.log

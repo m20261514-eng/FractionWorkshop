@@ -1,0 +1,242 @@
+[
+  {
+    "id": "W01",
+    "name": "팝콘 물약",
+    "description": "재채기할 때마다 팝콘이 발생한다. 현재까지 옥수수를 넣은 기록은 없다.",
+    "kind": "weird",
+    "bottle": "B04",
+    "gradient": [
+      "#a7ab3d",
+      "#48532c"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W02",
+    "name": "방귀 물약",
+    "description": "걸을 때마다 방귀 소리가 발생한다. 냄새의 원인은 조사 중이다.",
+    "kind": "weird",
+    "bottle": "B05",
+    "gradient": [
+      "#789343",
+      "#252b23"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W03",
+    "name": "고양이 물약",
+    "description": "모든 대화가 야옹으로 변환된다. 의사소통에 문제가 있다.",
+    "kind": "weird",
+    "bottle": "B06",
+    "gradient": [
+      "#282b28",
+      "#526341"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W04",
+    "name": "바나나 물약",
+    "description": "손가락이 바나나로 변한다. 도구 사용이 어려워진다.",
+    "kind": "weird",
+    "bottle": "B04",
+    "gradient": [
+      "#a7ab3d",
+      "#48532c"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W05",
+    "name": "버섯 머리 물약",
+    "description": "머리 위에 버섯이 자란다. 머리를 감을 때 물을 너무 많이 주지 말 것.",
+    "kind": "weird",
+    "bottle": "B05",
+    "gradient": [
+      "#789343",
+      "#252b23"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W06",
+    "name": "엉덩이 댄스 물약",
+    "description": "엉덩이가 주인의 허락 없이 춤을 춘다. 멈추는 방법은 아직 모른다.",
+    "kind": "weird",
+    "bottle": "B06",
+    "gradient": [
+      "#282b28",
+      "#526341"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W07",
+    "name": "거꾸로 물약",
+    "description": "앞으로 걸으려 하면 뒤로 이동한다. 목적지를 반대로 생각해야 한다.",
+    "kind": "weird",
+    "bottle": "B04",
+    "gradient": [
+      "#a7ab3d",
+      "#48532c"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W08",
+    "name": "국수 물약",
+    "description": "머리카락이 국수로 변한다. 미용사보다 요리사가 필요하다.",
+    "kind": "weird",
+    "bottle": "B05",
+    "gradient": [
+      "#789343",
+      "#252b23"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W09",
+    "name": "왕콧물 물약",
+    "description": "콧물 대신 보석이 나온다. 경제적 가치는 추가 연구가 필요하다.",
+    "kind": "weird",
+    "bottle": "B06",
+    "gradient": [
+      "#282b28",
+      "#526341"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W10",
+    "name": "딸꾹질 물약",
+    "description": "딸꾹질 때마다 몸의 색이 변한다. 위장술에는 불안정하다.",
+    "kind": "weird",
+    "bottle": "B04",
+    "gradient": [
+      "#a7ab3d",
+      "#48532c"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W11",
+    "name": "오리발 물약",
+    "description": "발이 오리발로 변한다. 꽥꽥 소리도 함께 난다.",
+    "kind": "weird",
+    "bottle": "B05",
+    "gradient": [
+      "#789343",
+      "#252b23"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W12",
+    "name": "양말 물약",
+    "description": "정체불명의 양말 한 짝이 따라다닌다. 나머지 한 짝은 아직 못 찾았다.",
+    "kind": "weird",
+    "bottle": "B06",
+    "gradient": [
+      "#282b28",
+      "#526341"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W13",
+    "name": "두부 물약",
+    "description": "온몸이 두부처럼 말랑해진다. 넘어져도 아프지 않은지는 확인하지 못했다.",
+    "kind": "weird",
+    "bottle": "B04",
+    "gradient": [
+      "#a7ab3d",
+      "#48532c"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W14",
+    "name": "콧수염 물약",
+    "description": "거대한 콧수염이 자란다. 코가 없는 생명체에게도 효과가 나타난다.",
+    "kind": "weird",
+    "bottle": "B05",
+    "gradient": [
+      "#789343",
+      "#252b23"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W15",
+    "name": "비눗방울 물약",
+    "description": "말할 때마다 비눗방울이 나온다. 긴 대화는 권장하지 않는다.",
+    "kind": "weird",
+    "bottle": "B06",
+    "gradient": [
+      "#282b28",
+      "#526341"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W16",
+    "name": "감자 물약",
+    "description": "놀랄 때마다 감자로 변한다. 감자를 놀라게 하면 어떻게 되는지는 모른다.",
+    "kind": "weird",
+    "bottle": "B04",
+    "gradient": [
+      "#a7ab3d",
+      "#48532c"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W17",
+    "name": "삑삑이 물약",
+    "description": "움직일 때마다 장난감 소리가 난다. 몰래 이동할 수 없다.",
+    "kind": "weird",
+    "bottle": "B05",
+    "gradient": [
+      "#789343",
+      "#252b23"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W18",
+    "name": "닭 물약",
+    "description": "중요한 순간에 꼬끼오를 외친다. 발표 시간에는 사용하지 않는 것이 좋다.",
+    "kind": "weird",
+    "bottle": "B06",
+    "gradient": [
+      "#282b28",
+      "#526341"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W19",
+    "name": "털복숭이 물약",
+    "description": "온몸에 털이 자라난다. 먼지 뭉치에게는 별다른 효과가 없다.",
+    "kind": "weird",
+    "bottle": "B04",
+    "gradient": [
+      "#a7ab3d",
+      "#48532c"
+    ],
+    "bestiary": false
+  },
+  {
+    "id": "W20",
+    "name": "투명 바지 물약",
+    "description": "다리만 투명해진다. 공중에 떠 보이지만 비행은 불가능하다.",
+    "kind": "weird",
+    "bottle": "B05",
+    "gradient": [
+      "#789343",
+      "#252b23"
+    ],
+    "bestiary": false
+  }
+]

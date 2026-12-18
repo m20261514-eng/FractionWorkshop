@@ -1,0 +1,444 @@
+[
+  {
+    "id": "P01",
+    "name": "용기의 물약",
+    "description": "두려움을 잊고 한 걸음 내디딜 수 있다. 무모함과는 구별해야 한다.",
+    "kind": "normal",
+    "bottle": "B01",
+    "gradient": [
+      "#d74b59",
+      "#f5bc69"
+    ],
+    "ingredients": [
+      "I01",
+      "I04",
+      "I07"
+    ],
+    "clues": [
+      "뜨거운 열매",
+      "행운을 부르는 잎",
+      "새벽의 맑은 물"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P02",
+    "name": "불꽃 물약",
+    "description": "작은 불꽃을 만들어 낸다. 촛불을 켤 때 특히 유용하다.",
+    "kind": "normal",
+    "bottle": "B02",
+    "gradient": [
+      "#b92f29",
+      "#f8ac44"
+    ],
+    "ingredients": [
+      "I01",
+      "I05",
+      "I10"
+    ],
+    "clues": [
+      "화산 열매",
+      "별에서 떨어진 가루",
+      "단단한 돌"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P03",
+    "name": "눈꽃 물약",
+    "description": "한여름에도 사뿐히 눈꽃을 피워 낸다.",
+    "kind": "normal",
+    "bottle": "B03",
+    "gradient": [
+      "#74a7de",
+      "#dcf5ff"
+    ],
+    "ingredients": [
+      "I02",
+      "I05",
+      "I07"
+    ],
+    "clues": [
+      "녹지 않는 결정",
+      "맑은 이슬",
+      "별빛 가루"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P04",
+    "name": "질풍 물약",
+    "description": "바람처럼 빠르게 달릴 수 있다. 멈추는 연습도 필요하다.",
+    "kind": "normal",
+    "bottle": "B01",
+    "gradient": [
+      "#257f91",
+      "#a5dfc9"
+    ],
+    "ingredients": [
+      "I01",
+      "I03",
+      "I15"
+    ],
+    "clues": [
+      "빠른 새의 깃털",
+      "매운 열매",
+      "일주일 숙성 양말"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P05",
+    "name": "구름 날개 물약",
+    "description": "구름처럼 가볍게 하늘을 날 수 있다.",
+    "kind": "normal",
+    "bottle": "B02",
+    "gradient": [
+      "#99b4ec",
+      "#f1eafc"
+    ],
+    "ingredients": [
+      "I03",
+      "I05",
+      "I11"
+    ],
+    "clues": [
+      "바람 깃털",
+      "구름 조각",
+      "별 가루"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P06",
+    "name": "행운의 물약",
+    "description": "작은 행운을 불러온다. 시험 정답까지 알려 주지는 않는다.",
+    "kind": "normal",
+    "bottle": "B03",
+    "gradient": [
+      "#649e4e",
+      "#f6d96b"
+    ],
+    "ingredients": [
+      "I04",
+      "I05",
+      "I09"
+    ],
+    "clues": [
+      "네잎 행운",
+      "별빛 가루",
+      "달콤한 꿀"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P07",
+    "name": "별빛 물약",
+    "description": "어두운 밤을 작은 별빛으로 밝혀 준다.",
+    "kind": "normal",
+    "bottle": "B01",
+    "gradient": [
+      "#30276b",
+      "#ddb8f4"
+    ],
+    "ingredients": [
+      "I05",
+      "I06",
+      "I07"
+    ],
+    "clues": [
+      "떨어진 별 가루",
+      "밤에 자라는 버섯",
+      "새벽 이슬"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P08",
+    "name": "달콤한 꿈 물약",
+    "description": "가장 행복했던 기억을 꿈속에서 다시 만날 수 있다.",
+    "kind": "normal",
+    "bottle": "B02",
+    "gradient": [
+      "#7665bf",
+      "#f6b2d4"
+    ],
+    "ingredients": [
+      "I06",
+      "I09",
+      "I11"
+    ],
+    "clues": [
+      "달빛 버섯",
+      "달콤한 꿀",
+      "부드러운 구름"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P09",
+    "name": "아침 햇살 물약",
+    "description": "아침에 상쾌하게 눈을 뜨게 한다. 이불의 유혹은 별개다.",
+    "kind": "normal",
+    "bottle": "B03",
+    "gradient": [
+      "#ef8e47",
+      "#fff0a0"
+    ],
+    "ingredients": [
+      "I01",
+      "I07",
+      "I09"
+    ],
+    "clues": [
+      "뜨거운 열매",
+      "마법 꿀",
+      "새벽 이슬"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P10",
+    "name": "꽃망울 물약",
+    "description": "그 자리에 아름다운 꽃을 피워 낸다.",
+    "kind": "normal",
+    "bottle": "B01",
+    "gradient": [
+      "#b75683",
+      "#fac1ae"
+    ],
+    "ingredients": [
+      "I04",
+      "I07",
+      "I08"
+    ],
+    "clues": [
+      "칭찬받는 꽃",
+      "아침 이슬",
+      "행운의 잎"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P11",
+    "name": "쑥쑥 물약",
+    "description": "몸집을 크게 만들어 준다. 문을 통과할 때 주의할 것.",
+    "kind": "normal",
+    "bottle": "B02",
+    "gradient": [
+      "#458052",
+      "#b9db78"
+    ],
+    "ingredients": [
+      "I08",
+      "I09",
+      "I10"
+    ],
+    "clues": [
+      "요정 꽃",
+      "달콤한 꿀",
+      "튼튼한 돌"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P12",
+    "name": "쪼꼬미 물약",
+    "description": "몸집을 아주 작게 만들어 준다. 개미와 인사를 나눌 수 있다.",
+    "kind": "normal",
+    "bottle": "B03",
+    "gradient": [
+      "#ffb08d",
+      "#fae1a5"
+    ],
+    "ingredients": [
+      "I08",
+      "I11",
+      "I12"
+    ],
+    "clues": [
+      "요정 꽃",
+      "구름 솜",
+      "일곱 색 결정"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P13",
+    "name": "천하장사 물약",
+    "description": "무거운 물건도 가볍게 들어 올릴 수 있다.",
+    "kind": "normal",
+    "bottle": "B01",
+    "gradient": [
+      "#a45743",
+      "#e9b574"
+    ],
+    "ingredients": [
+      "I01",
+      "I09",
+      "I10"
+    ],
+    "clues": [
+      "단단한 돌",
+      "불꽃 열매",
+      "마법 꿀"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P14",
+    "name": "깃털 물약",
+    "description": "몸이 깃털처럼 가벼워진다.",
+    "kind": "normal",
+    "bottle": "B02",
+    "gradient": [
+      "#aacccc",
+      "#f1e5ff"
+    ],
+    "ingredients": [
+      "I03",
+      "I11",
+      "I13"
+    ],
+    "clues": [
+      "하늘 구름",
+      "바람 깃털",
+      "침대 밑 먼지"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P15",
+    "name": "무지개 물약",
+    "description": "원하는 색으로 몸의 색깔을 바꿀 수 있다.",
+    "kind": "normal",
+    "bottle": "B03",
+    "gradient": [
+      "#ef9ea8",
+      "#ffe0a3",
+      "#a4cfbd",
+      "#adabe9"
+    ],
+    "ingredients": [
+      "I05",
+      "I08",
+      "I12"
+    ],
+    "clues": [
+      "무지개 결정",
+      "요정 꽃",
+      "별빛 가루"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P16",
+    "name": "투명 물약",
+    "description": "모습을 감출 수 있다. 발자국은 사라지지 않는다.",
+    "kind": "normal",
+    "bottle": "B01",
+    "gradient": [
+      "#8baec9",
+      "#eaf6ec"
+    ],
+    "ingredients": [
+      "I06",
+      "I12",
+      "I14"
+    ],
+    "clues": [
+      "일곱 색 결정",
+      "밤의 버섯",
+      "트롤의 끈적한 콧물"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P17",
+    "name": "기억의 물약",
+    "description": "잊어버린 기억을 떠올리게 한다. 잊고 싶은 기억도 포함된다.",
+    "kind": "normal",
+    "bottle": "B02",
+    "gradient": [
+      "#735792",
+      "#d7b8ea"
+    ],
+    "ingredients": [
+      "I04",
+      "I06",
+      "I10"
+    ],
+    "clues": [
+      "달빛 버섯",
+      "행운의 잎",
+      "튼튼한 돌"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P18",
+    "name": "빗방울 물약",
+    "description": "작은 비구름을 만들어 낸다. 화분에 물을 줄 때 편리하다.",
+    "kind": "normal",
+    "bottle": "B03",
+    "gradient": [
+      "#527baa",
+      "#b7dce8"
+    ],
+    "ingredients": [
+      "I02",
+      "I07",
+      "I11"
+    ],
+    "clues": [
+      "구름 솜",
+      "새벽 이슬",
+      "눈꽃 결정"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P19",
+    "name": "보물 탐지 물약",
+    "description": "숨겨진 보물의 위치를 알려 준다. 잃어버린 양말도 포함된다.",
+    "kind": "normal",
+    "bottle": "B01",
+    "gradient": [
+      "#b48231",
+      "#ffdf8e"
+    ],
+    "ingredients": [
+      "I04",
+      "I10",
+      "I12"
+    ],
+    "clues": [
+      "행운의 잎",
+      "무지개 결정",
+      "단단한 돌"
+    ],
+    "bestiary": true
+  },
+  {
+    "id": "P20",
+    "name": "춤추는 물약",
+    "description": "누구나 신나게 춤출 수 있다. 박자 감각은 보장하지 않는다.",
+    "kind": "normal",
+    "bottle": "B02",
+    "gradient": [
+      "#d96eaa",
+      "#f6bb72"
+    ],
+    "ingredients": [
+      "I03",
+      "I09",
+      "I12"
+    ],
+    "clues": [
+      "가벼운 깃털",
+      "알록달록 결정",
+      "달콤한 꿀"
+    ],
+    "bestiary": true
+  }
+]

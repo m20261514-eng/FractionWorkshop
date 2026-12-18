@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "initialIngredients": 0,
+  "normalPotionCount": 20,
+  "weirdPotionCount": 20,
+  "questSlotCount": 3,
+  "correctReward": 1,
+  "beginnerBonusEvery": 5,
+  "beginnerBonusMax": 5,
+  "questReward": 3,
+  "certificateInterval": 10,
+  "endingQuestCount": 60,
+  "endingRequiredPotionCount": 20,
+  "maxWrongAttempts": null,
+  "saveKey": "fraction-workshop-v1"
+}

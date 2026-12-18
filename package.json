@@ -1,0 +1,21 @@
+{
+  "name": "fraction-workshop",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test": "node --experimental-strip-types test.mjs",
+    "preview": "vite preview",
+    "e2e": "node browser.mjs"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.2.0",
+    "playwright-core": "^1.56.0",
+    "prettier": "^3.6.0"
+  }
+}

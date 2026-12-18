@@ -1,0 +1,92 @@
+[
+  {
+    "id": "C01",
+    "name": "토끼 기사",
+    "personality": "겁은 많지만 진지함",
+    "icon": "assets/customers/C01.png"
+  },
+  {
+    "id": "C02",
+    "name": "아기 드래곤",
+    "personality": "자존심이 강함",
+    "icon": "assets/customers/C02.png"
+  },
+  {
+    "id": "C03",
+    "name": "잠꾸러기 곰",
+    "personality": "언제나 졸려 함",
+    "icon": "assets/customers/C03.png"
+  },
+  {
+    "id": "C04",
+    "name": "상인 여우",
+    "personality": "말 많고 능청스러움",
+    "icon": "assets/customers/C04.png"
+  },
+  {
+    "id": "C05",
+    "name": "탐험가 펭귄",
+    "personality": "호기심이 넘침",
+    "icon": "assets/customers/C05.png"
+  },
+  {
+    "id": "C06",
+    "name": "부엉이 학자",
+    "personality": "아는 척을 좋아함",
+    "icon": "assets/customers/C06.png"
+  },
+  {
+    "id": "C07",
+    "name": "꼬마 유령",
+    "personality": "낯을 많이 가림",
+    "icon": "assets/customers/C07.png"
+  },
+  {
+    "id": "C08",
+    "name": "돌멩이 골렘",
+    "personality": "느리고 진중함",
+    "icon": "assets/customers/C08.png"
+  },
+  {
+    "id": "C09",
+    "name": "먼지 뭉치",
+    "personality": "자꾸 흩어짐",
+    "icon": "assets/customers/C09.png"
+  },
+  {
+    "id": "C10",
+    "name": "버섯 요정",
+    "personality": "엉뚱하고 긍정적임",
+    "icon": "assets/customers/C10.png"
+  },
+  {
+    "id": "C11",
+    "name": "말랑 슬라임",
+    "personality": "단단해지고 싶어 함",
+    "icon": "assets/customers/C11.png"
+  },
+  {
+    "id": "C12",
+    "name": "해골 신사",
+    "personality": "예의 바르고 신사적임",
+    "icon": "assets/customers/C12.png"
+  },
+  {
+    "id": "C13",
+    "name": "외눈 괴물",
+    "personality": "눈이 하나라 고민이 많음",
+    "icon": "assets/customers/C13.png"
+  },
+  {
+    "id": "C14",
+    "name": "보물상자 괴물",
+    "personality": "반짝이는 물건을 좋아함",
+    "icon": "assets/customers/C14.png"
+  },
+  {
+    "id": "C15",
+    "name": "촛불 정령",
+    "personality": "바람을 무서워함",
+    "icon": "assets/customers/C15.png"
+  }
+]
