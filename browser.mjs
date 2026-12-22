@@ -30,6 +30,7 @@ try {
   await page.goto(
     "http://127.0.0.1:" + server.config.preview.port + "/workshop/",
   );
+  await page.locator(".skipStory").click();
   await wait();
   await page.waitForTimeout(700);
   await page.evaluate(() => (Math.random = () => 0.25));
@@ -161,7 +162,8 @@ try {
   assert.equal((await state()).book.length, 1);
   assert.match((await state()).result.id, /^W/);
   await click("home");
-  await page.waitForSelector("dialog[open]",{state:"hidden"}); await page.evaluate(() => navigator.serviceWorker.ready.then(() => true));
+  await page.waitForSelector("dialog[open]", { state: "hidden" });
+  await page.evaluate(() => navigator.serviceWorker.ready.then(() => true));
   await page.context().setOffline(true);
   await page.reload();
   await wait();
@@ -175,4 +177,3 @@ try {
   await browser.close();
   server.httpServer.close();
 }
-

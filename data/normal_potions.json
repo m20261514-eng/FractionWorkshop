@@ -15,9 +15,18 @@
       "I07"
     ],
     "clues": [
-      "뜨거운 열매",
-      "행운을 부르는 잎",
-      "새벽의 맑은 물"
+      {
+        "id": "I01",
+        "named": false
+      },
+      {
+        "id": "I04",
+        "named": false
+      },
+      {
+        "id": "I07",
+        "named": false
+      }
     ],
     "bestiary": true
   },
@@ -37,9 +46,18 @@
       "I10"
     ],
     "clues": [
-      "화산 열매",
-      "별에서 떨어진 가루",
-      "단단한 돌"
+      {
+        "id": "I01",
+        "named": false
+      },
+      {
+        "id": "I05",
+        "named": false
+      },
+      {
+        "id": "I10",
+        "named": false
+      }
     ],
     "bestiary": true
   },
@@ -59,9 +77,18 @@
       "I07"
     ],
     "clues": [
-      "녹지 않는 결정",
-      "맑은 이슬",
-      "별빛 가루"
+      {
+        "id": "I02",
+        "named": false
+      },
+      {
+        "id": "I07",
+        "named": false
+      },
+      {
+        "id": "I05",
+        "named": true
+      }
     ],
     "bestiary": true
   },
@@ -81,9 +108,18 @@
       "I15"
     ],
     "clues": [
-      "빠른 새의 깃털",
-      "매운 열매",
-      "일주일 숙성 양말"
+      {
+        "id": "I03",
+        "named": false
+      },
+      {
+        "id": "I01",
+        "named": true
+      },
+      {
+        "id": "I15",
+        "named": false
+      }
     ],
     "bestiary": true
   },
@@ -103,9 +139,18 @@
       "I11"
     ],
     "clues": [
-      "바람 깃털",
-      "구름 조각",
-      "별 가루"
+      {
+        "id": "I03",
+        "named": true
+      },
+      {
+        "id": "I11",
+        "named": false
+      },
+      {
+        "id": "I05",
+        "named": true
+      }
     ],
     "bestiary": true
   },
@@ -125,9 +170,18 @@
       "I09"
     ],
     "clues": [
-      "네잎 행운",
-      "별빛 가루",
-      "달콤한 꿀"
+      {
+        "id": "I04",
+        "named": false
+      },
+      {
+        "id": "I05",
+        "named": true
+      },
+      {
+        "id": "I09",
+        "named": false
+      }
     ],
     "bestiary": true
   },
@@ -147,9 +201,18 @@
       "I07"
     ],
     "clues": [
-      "떨어진 별 가루",
-      "밤에 자라는 버섯",
-      "새벽 이슬"
+      {
+        "id": "I05",
+        "named": false
+      },
+      {
+        "id": "I06",
+        "named": false
+      },
+      {
+        "id": "I07",
+        "named": true
+      }
     ],
     "bestiary": true
   },
@@ -169,9 +232,18 @@
       "I11"
     ],
     "clues": [
-      "달빛 버섯",
-      "달콤한 꿀",
-      "부드러운 구름"
+      {
+        "id": "I06",
+        "named": true
+      },
+      {
+        "id": "I09",
+        "named": false
+      },
+      {
+        "id": "I11",
+        "named": false
+      }
     ],
     "bestiary": true
   },
@@ -191,9 +263,18 @@
       "I09"
     ],
     "clues": [
-      "뜨거운 열매",
-      "마법 꿀",
-      "새벽 이슬"
+      {
+        "id": "I01",
+        "named": false
+      },
+      {
+        "id": "I09",
+        "named": true
+      },
+      {
+        "id": "I07",
+        "named": true
+      }
     ],
     "bestiary": true
   },
@@ -213,9 +294,18 @@
       "I08"
     ],
     "clues": [
-      "칭찬받는 꽃",
-      "아침 이슬",
-      "행운의 잎"
+      {
+        "id": "I08",
+        "named": false
+      },
+      {
+        "id": "I07",
+        "named": true
+      },
+      {
+        "id": "I04",
+        "named": true
+      }
     ],
     "bestiary": true
   },
@@ -235,9 +325,18 @@
       "I10"
     ],
     "clues": [
-      "요정 꽃",
-      "달콤한 꿀",
-      "튼튼한 돌"
+      {
+        "id": "I08",
+        "named": true
+      },
+      {
+        "id": "I09",
+        "named": false
+      },
+      {
+        "id": "I10",
+        "named": true
+      }
     ],
     "bestiary": true
   },
@@ -257,9 +356,18 @@
       "I12"
     ],
     "clues": [
-      "요정 꽃",
-      "구름 솜",
-      "일곱 색 결정"
+      {
+        "id": "I08",
+        "named": true
+      },
+      {
+        "id": "I11",
+        "named": true
+      },
+      {
+        "id": "I12",
+        "named": false
+      }
     ],
     "bestiary": true
   },
@@ -279,9 +387,18 @@
       "I10"
     ],
     "clues": [
-      "단단한 돌",
-      "불꽃 열매",
-      "마법 꿀"
+      {
+        "id": "I10",
+        "named": false
+      },
+      {
+        "id": "I01",
+        "named": true
+      },
+      {
+        "id": "I09",
+        "named": true
+      }
     ],
     "bestiary": true
   },
@@ -301,9 +418,18 @@
       "I13"
     ],
     "clues": [
-      "하늘 구름",
-      "바람 깃털",
-      "침대 밑 먼지"
+      {
+        "id": "I11",
+        "named": false
+      },
+      {
+        "id": "I03",
+        "named": true
+      },
+      {
+        "id": "I13",
+        "named": false
+      }
     ],
     "bestiary": true
   },
@@ -325,9 +451,18 @@
       "I12"
     ],
     "clues": [
-      "무지개 결정",
-      "요정 꽃",
-      "별빛 가루"
+      {
+        "id": "I12",
+        "named": true
+      },
+      {
+        "id": "I08",
+        "named": true
+      },
+      {
+        "id": "I05",
+        "named": true
+      }
     ],
     "bestiary": true
   },
@@ -347,9 +482,18 @@
       "I14"
     ],
     "clues": [
-      "일곱 색 결정",
-      "밤의 버섯",
-      "트롤의 끈적한 콧물"
+      {
+        "id": "I12",
+        "named": false
+      },
+      {
+        "id": "I06",
+        "named": false
+      },
+      {
+        "id": "I14",
+        "named": false
+      }
     ],
     "bestiary": true
   },
@@ -369,9 +513,18 @@
       "I10"
     ],
     "clues": [
-      "달빛 버섯",
-      "행운의 잎",
-      "튼튼한 돌"
+      {
+        "id": "I06",
+        "named": true
+      },
+      {
+        "id": "I04",
+        "named": true
+      },
+      {
+        "id": "I10",
+        "named": true
+      }
     ],
     "bestiary": true
   },
@@ -391,9 +544,18 @@
       "I11"
     ],
     "clues": [
-      "구름 솜",
-      "새벽 이슬",
-      "눈꽃 결정"
+      {
+        "id": "I11",
+        "named": true
+      },
+      {
+        "id": "I07",
+        "named": true
+      },
+      {
+        "id": "I02",
+        "named": true
+      }
     ],
     "bestiary": true
   },
@@ -413,9 +575,18 @@
       "I12"
     ],
     "clues": [
-      "행운의 잎",
-      "무지개 결정",
-      "단단한 돌"
+      {
+        "id": "I04",
+        "named": true
+      },
+      {
+        "id": "I12",
+        "named": true
+      },
+      {
+        "id": "I10",
+        "named": false
+      }
     ],
     "bestiary": true
   },
@@ -435,9 +606,18 @@
       "I12"
     ],
     "clues": [
-      "가벼운 깃털",
-      "알록달록 결정",
-      "달콤한 꿀"
+      {
+        "id": "I03",
+        "named": false
+      },
+      {
+        "id": "I12",
+        "named": false
+      },
+      {
+        "id": "I09",
+        "named": false
+      }
     ],
     "bestiary": true
   }

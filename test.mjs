@@ -121,3 +121,46 @@ for (const patch of bad)
   assert.throws(() => parse(JSON.stringify({ ...s, ...patch })));
 assert.throws(() => parse("{"));
 console.log("bonuses, transaction, certificate, ending, invalid saves OK");
+import { readFileSync } from "node:fs";
+import { clueText, bottlePath } from "./dataLoader.ts";
+const catalog = [...I, ...C, ...P, ...W];
+assert.equal(new Set(catalog.map((x) => x.id)).size, 70);
+assert.equal(new Set(catalog.map((x) => x.name.replaceAll(" ", ""))).size, 70);
+for (const [group, prefix] of [
+  [I, "I"],
+  [C, "C"],
+  [P, "P"],
+  [W, "W"],
+]) {
+  group.forEach((x, i) => {
+    assert.equal(x.id, prefix + String(i + 1).padStart(2, "0"));
+    assert.equal(x.name, x.name.trim().replace(/\s+/g, " "));
+    if (x.icon)
+      assert.equal(
+        x.icon,
+        "assets/" +
+          (prefix === "C" ? "customers" : "ingredients") +
+          "/" +
+          x.id +
+          ".png",
+      );
+    else assert.match(x.bottle, prefix === "P" ? /^B0[123]$/ : /^B0[456]$/);
+    const png = readFileSync(x.icon || bottlePath(x.bottle));
+    assert.equal(png.readUInt32BE(16), 128);
+    assert.equal(png.readUInt32BE(20), 128);
+  });
+}
+for (const p of P) {
+  assert.deepEqual(p.clues.map((c) => c.id).sort(), p.ingredients);
+  for (const c of p.clues) {
+    assert.equal(typeof c.named, "boolean");
+    assert.equal(
+      clueText(c),
+      c.named ? find(I, c.id).name : find(I, c.id).hint,
+    );
+    assert(
+      !/매운\s*열매|화산 열매|요정 꽃|아침 이슬|별 가루/.test(clueText(c)),
+    );
+  }
+}
+console.log("70 catalog IDs, names, graphics and 60 clues OK");

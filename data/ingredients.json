@@ -3,9 +3,10 @@
     "id": "I01",
     "name": "불꽃 열매",
     "traits": "불·힘·용기",
-    "description": "화산 근처에서 자라는 매운 열매. 용기가 생긴다는데 너무 매워서 그런 것일 수도 있다.",
+    "description": "화산 근처에서 자라며 아주 맵다. 용기가 생긴다는데 너무 매워서 그런 것일 수도 있다.",
     "icon": "assets/ingredients/I01.png",
-    "weight": 1
+    "weight": 1,
+    "hint": "화산 근처에서 자라요"
   },
   {
     "id": "I02",
@@ -13,7 +14,8 @@
     "traits": "얼음·추위",
     "description": "한여름에도 녹지 않는 얼음. 마녀의 냉장고를 대신한다.",
     "icon": "assets/ingredients/I02.png",
-    "weight": 1
+    "weight": 1,
+    "hint": "한여름에도 녹지 않아요"
   },
   {
     "id": "I03",
@@ -21,7 +23,8 @@
     "traits": "속도·비행",
     "description": "세상에서 가장 빠른 새의 깃털. 어떻게 채집했는지는 아무도 모른다.",
     "icon": "assets/ingredients/I03.png",
-    "weight": 1
+    "weight": 1,
+    "hint": "세상에서 가장 빠른 새가 떨어뜨렸어요"
   },
   {
     "id": "I04",
@@ -29,7 +32,8 @@
     "traits": "행운·희망",
     "description": "좋은 일이 생기는 잎. 이 잎을 찾는 데 행운을 다 썼을 수도 있다.",
     "icon": "assets/ingredients/I04.png",
-    "weight": 1
+    "weight": 1,
+    "hint": "잎이 네 장이라 행운을 불러요"
   },
   {
     "id": "I05",
@@ -37,7 +41,8 @@
     "traits": "빛·마법",
     "description": "밤하늘에서 떨어진 별의 가루. 일반 설탕과 구별하기 어렵다.",
     "icon": "assets/ingredients/I05.png",
-    "weight": 1
+    "weight": 1,
+    "hint": "밤하늘에서 떨어져 반짝여요"
   },
   {
     "id": "I06",
@@ -45,7 +50,8 @@
     "traits": "밤·잠·꿈",
     "description": "달빛을 먹고 자란다. 해가 뜨면 자는 척을 한다.",
     "icon": "assets/ingredients/I06.png",
-    "weight": 1
+    "weight": 1,
+    "hint": "달빛을 먹고 자라요"
   },
   {
     "id": "I07",
@@ -53,7 +59,8 @@
     "traits": "물·맑음·회복",
     "description": "해 뜨기 전에만 모을 수 있다. 덕분에 마녀는 늦잠을 잘 수 없다.",
     "icon": "assets/ingredients/I07.png",
-    "weight": 1
+    "weight": 1,
+    "hint": "해가 뜨기 전에만 모을 수 있어요"
   },
   {
     "id": "I08",
@@ -61,7 +68,8 @@
     "traits": "성장·향기",
     "description": "칭찬을 받을수록 잘 자란다. 하루 세 번 예쁘다고 말해 줘야 한다.",
     "icon": "assets/ingredients/I08.png",
-    "weight": 1
+    "weight": 1,
+    "hint": "칭찬할수록 잘 자라요"
   },
   {
     "id": "I09",
@@ -69,7 +77,8 @@
     "traits": "달콤함·활력",
     "description": "특별한 벌들이 만들었다. 연구보다 간식으로 더 많이 사용된다.",
     "icon": "assets/ingredients/I09.png",
-    "weight": 1
+    "weight": 1,
+    "hint": "특별한 벌이 만든 달콤한 재료예요"
   },
   {
     "id": "I10",
@@ -77,7 +86,8 @@
     "traits": "힘·단단함",
     "description": "천 년이 지나도 부서지지 않는다. 지금까지 확인한 기록은 3일이다.",
     "icon": "assets/ingredients/I10.png",
-    "weight": 1
+    "weight": 1,
+    "hint": "천 년이 지나도 부서지지 않는대요"
   },
   {
     "id": "I11",
@@ -85,7 +95,8 @@
     "traits": "가벼움·부드러움",
     "description": "하늘에서 모은 구름 조각. 바람이 불면 연구비와 함께 날아간다.",
     "icon": "assets/ingredients/I11.png",
-    "weight": 1
+    "weight": 1,
+    "hint": "하늘에서 모아 폭신폭신해요"
   },
   {
     "id": "I12",
@@ -93,7 +104,8 @@
     "traits": "색깔·변화",
     "description": "일곱 색을 품은 수정. 연구 도중 분홍색 신발 세 짝이 발견되었다.",
     "icon": "assets/ingredients/I12.png",
-    "weight": 1
+    "weight": 1,
+    "hint": "일곱 가지 색으로 빛나요"
   },
   {
     "id": "I13",
@@ -101,7 +113,8 @@
     "traits": "가벼움·재채기·털",
     "description": "침대 밑에서 100일 이상 숙성되었다. 청소하지 않을수록 품질이 우수하다.",
     "icon": "assets/ingredients/I13.png",
-    "weight": 1
+    "weight": 1,
+    "hint": "침대 밑에서 100일 동안 숙성했어요"
   },
   {
     "id": "I14",
@@ -109,7 +122,8 @@
     "traits": "끈적임·변신·말랑함",
     "description": "신선할수록 끈적임이 뛰어난 물질. 채집 방법은 묻지 말자.",
     "icon": "assets/ingredients/I14.png",
-    "weight": 1
+    "weight": 1,
+    "hint": "트롤이 재채기하면 나와요"
   },
   {
     "id": "I15",
@@ -117,6 +131,7 @@
     "traits": "악취·혼란",
     "description": "최소 7일 착용해야 얻는 고급 재료. 세탁하는 순간 모든 마력이 사라진다.",
     "icon": "assets/ingredients/I15.png",
-    "weight": 1
+    "weight": 1,
+    "hint": "마녀가 일주일 이상 신었어요"
   }
 ]

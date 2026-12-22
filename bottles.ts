@@ -1,16 +1,16 @@
-import { P } from "./dataLoader.ts";
+import { P, bottlePath } from "./dataLoader.ts";
 export const bottles: Record<string, string> = {};
 export async function paint() {
   async function load(id: string) {
     const i = new Image();
-    i.src = "./assets/potion_bottles/" + id + ".png";
+    i.src = bottlePath(id);
     await i.decode();
     return i;
   }
   for (const id of ["B01", "B02", "B03"]) {
     const canvas = document.createElement("canvas");
     canvas.width = canvas.height = 128;
-    const ctx = canvas.getContext("2d")!;
+    const ctx = canvas.getContext("2d", { willReadFrequently: true })!;
     ctx.drawImage(await load(id + "_liquid_mask"), 0, 0);
     const mask = ctx.getImageData(0, 0, 128, 128).data;
     const image = await load(id);

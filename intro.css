@@ -1,0 +1,396 @@
+@font-face {
+  font-family: Maru;
+  src: url("./assets/fonts/maruburi/OTF/MaruBuri-Regular.otf");
+  font-weight: 400;
+}
+@font-face {
+  font-family: Maru;
+  src: url("./assets/fonts/maruburi/OTF/MaruBuri-Bold.otf");
+  font-weight: 700;
+}
+.story[open] {
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(#1b0e14bd, #180e0ac7),
+    url("./assets/backgrounds/workshop.png") center/cover;
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: calc(62px + env(safe-area-inset-top))
+    max(24px, env(safe-area-inset-right))
+    calc(28px + env(safe-area-inset-bottom))
+    max(24px, env(safe-area-inset-left));
+  animation: storyIn 0.65s both;
+}
+.story::backdrop {
+  background: #160e0b;
+}
+.story.leaving {
+  animation: storyOut 0.41s both;
+}
+.story .skipStory {
+  position: absolute;
+  right: max(12px, env(safe-area-inset-right));
+  top: calc(6px + env(safe-area-inset-top));
+  background: #27160ebe;
+  color: #ffe5ad;
+  font: 600 16px P;
+  border: 1px solid #bb905c;
+  box-shadow: none;
+  z-index: 3;
+}
+.scrollCase {
+  position: relative;
+  width: min(100%, 790px);
+  height: fit-content;
+  animation: arrive 0.56s 0.25s both;
+  filter: drop-shadow(0 8px 6px #17090388);
+}
+.parchment {
+  padding: 12px 13px;
+  background: linear-gradient(
+    90deg,
+    #95552b,
+    #deb171 2%,
+    #f1cd89 9%,
+    #f7daa3 47%,
+    #f0cd8c 92%,
+    #bd8244 99%,
+    #884323
+  );
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    99.7% 15%,
+    100% 22%,
+    99% 23%,
+    100% 23.5%,
+    99.7% 55%,
+    100% 76%,
+    99% 77%,
+    100% 78%,
+    100% 100%,
+    0 100%,
+    0 80%,
+    0.6% 79%,
+    0 78%,
+    0 48%,
+    1.1% 47%,
+    0 46%,
+    0.3% 22%
+  );
+  box-shadow: inset 0 0 28px #853e19ad;
+  transform: scaleY(0.048);
+}
+.vellum {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  max-height: calc(
+    100dvh - 124px - env(safe-area-inset-top) - env(safe-area-inset-bottom)
+  );
+  padding: clamp(12px, 2.6vh, 32px) clamp(10px, 3vw, 35px);
+  border: 3px double #995b2cb0;
+  background:
+    radial-gradient(ellipse, #fff0c688, transparent 83%),
+    repeating-linear-gradient(2deg, #87512306 0 1px, transparent 1px 4px);
+  visibility: hidden;
+}
+.story h2 {
+  font:
+    700 clamp(22px, 4.4vmin, 38px)/1.4 Maru,
+    serif;
+  color: #582812;
+  text-shadow: 0 2px #fff0b0;
+}
+.story h2:before,
+.story h2:after {
+  content: "✦";
+  font: 0.62em serif;
+  vertical-align: middle;
+  color: #935b28;
+  margin: 0 0.55em;
+}
+.tale {
+  overflow: auto;
+  min-height: 0;
+  font:
+    400 clamp(17px, 2.42vmin, 21px)/1.62 Maru,
+    serif;
+  color: #432313;
+  scrollbar-width: thin;
+}
+.tale p {
+  margin: 0.57em 0;
+  text-wrap: pretty;
+  animation: words 0.55s both;
+}
+.tale p:last-child {
+  margin-bottom: 0.5em;
+}
+.storyActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  font: 600 15px P;
+  color: #764621;
+}
+.storyActions button {
+  font:
+    700 17px Maru,
+    serif;
+}
+.story .enterStory {
+  background: linear-gradient(#82893a, #535c21);
+  border: 2px solid #6c411d;
+  color: #fff6cc;
+  box-shadow:
+    inset 0 0 0 2px #f8ca65,
+    inset 0 0 0 3px #97702a,
+    0 3px #744018;
+  text-shadow: 1px 1px #433514;
+  padding: 10px 22px;
+  animation: words 0.42s both;
+}
+.rod {
+  position: absolute;
+  left: -3%;
+  width: 106%;
+  height: 24px;
+  top: 50%;
+  background: linear-gradient(
+    #35170e 0 10%,
+    #9e542c 10% 20%,
+    #df9552 20% 27%,
+    #7a371d 27% 38%,
+    #e3a351 38% 46%,
+    #ffe0a0 46% 57%,
+    #cd863c 57% 72%,
+    #653119 72% 85%,
+    #351308 85%
+  );
+  box-shadow: 0 3px #48241444;
+}
+.topRod {
+  transform: translateY(-100%);
+}
+.rod:before,
+.rod:after {
+  position: absolute;
+  content: "";
+  width: clamp(22px, 5vw, 42px);
+  height: 36px;
+  top: -6px;
+  background:
+    linear-gradient(
+      90deg,
+      transparent 26%,
+      #f3b857 26% 33%,
+      #713416 33% 42%,
+      transparent 42% 73%,
+      #c88639 73% 82%,
+      #3f190e 82%
+    ),
+    linear-gradient(
+      #32150c 8%,
+      #804021 8% 19%,
+      #c17038 19% 29%,
+      #864221 29% 48%,
+      #532511 48% 81%,
+      #30150d 81%
+    );
+  clip-path: polygon(
+    0 32%,
+    15% 32%,
+    15% 14%,
+    38% 14%,
+    38% 0,
+    100% 0,
+    100% 100%,
+    38% 100%,
+    38% 86%,
+    15% 86%,
+    15% 68%,
+    0 68%
+  );
+}
+.rod:before {
+  left: -8px;
+}
+.rod:after {
+  right: -8px;
+  transform: scaleX(-1);
+}
+.wax {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 76px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  background: #97271c;
+  border-radius: 46% 54% 49% 43%;
+  border: 4px solid #541712;
+  box-shadow:
+    inset 4px 5px #e45f39,
+    inset -5px -5px #751918,
+    0 5px #39110e77;
+}
+.wax span {
+  border: 3px solid #621a13;
+  border-radius: 50%;
+  color: #f29c52;
+  text-shadow: 2px 3px #5b100e;
+  font: 36px/44px serif;
+  width: 50px;
+  box-shadow: 0 2px #df6038;
+}
+.unroll .wax {
+  animation: release 0.46s both;
+}
+.unroll .parchment {
+  transition: transform 0.76s 0.16s;
+  transform: none;
+}
+.unroll .rod {
+  transition: top 0.76s 0.16s;
+}
+.unroll .topRod {
+  top: 0;
+  transform: translateY(-50%);
+}
+.unroll .bottomRod {
+  top: 100%;
+  transform: translateY(-50%);
+}
+.unroll .vellum {
+  visibility: visible;
+  animation: storyIn 0.44s 0.78s both;
+}
+.motes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.motes i {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: #ffd06a;
+  box-shadow: 0 0 7px #ffa634;
+  animation: floatGold 6s infinite;
+}
+@keyframes storyIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes storyOut {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.92);
+  }
+}
+@keyframes words {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@keyframes release {
+  to {
+    transform: translate(-50%, 12%) rotate(23deg) scale(0.75);
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@keyframes floatGold {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate(12px, -90px);
+  }
+}
+@media (max-width: 550px) {
+  .story[open] {
+    padding-inline: 19px;
+  }
+  .vellum {
+    padding: 15px 8px;
+  }
+  .parchment {
+    padding-inline: 7px;
+  }
+  .storyActions {
+    gap: 6px;
+  }
+  .story .enterStory {
+    padding-inline: 14px;
+  }
+  .storyActions button {
+    font-size: 16px;
+  }
+  .tale {
+    text-align: left;
+    line-height: 1.55;
+  }
+  .story h2 {
+    font-size: 21px;
+  }
+}
+@media (max-height: 500px) {
+  .vellum {
+    padding: 6px 12px;
+  }
+  .tale p {
+    margin: 4px 0;
+  }
+  .tale {
+    line-height: 1.4;
+  }
+  .story h2 {
+    font-size: 21px;
+  }
+  .storyActions {
+    min-height: 46px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .story[open],
+  .story * {
+    animation-duration: 1ms !important;
+    animation-delay: 0s !important;
+    transition: none !important;
+  }
+}
+.hints {
+  font: 500 clamp(16px, 2.4vmin, 21px)/1.5 P;
+  margin-top: 5px;
+}

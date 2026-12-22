@@ -12,3 +12,10 @@ export const pick = <T>(a: T[]) => a[int(0, a.length - 1)];
 export const find = <T extends { id: string }>(a: T[], id: string) =>
   a.find((x) => x.id === id)!;
 export const potions = [...P, ...W];
+
+export const bottlePath = (id: string) =>
+  "./assets/potion_bottles/" + id + ".png";
+export function clueText({ id, named }: { id: string; named: boolean }) {
+  const x = find(I, id);
+  return named ? x.name : x.hint;
+}

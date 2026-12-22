@@ -1,5 +1,16 @@
 import "./scene";
-import { I, P, Q, C, find, pick, potions } from "./dataLoader.ts";
+import { intro, needsIntro } from "./intro.ts";
+import {
+  I,
+  P,
+  Q,
+  C,
+  find,
+  pick,
+  potions,
+  clueText,
+  bottlePath,
+} from "./dataLoader.ts";
 import { state as s, init, change, parse, warning } from "./saveStore.ts";
 import { earned, certificate, ending, claim, reward, brew } from "./engine.ts";
 import {
@@ -24,12 +35,33 @@ let page = "",
   quest = "",
   wins = 0,
   timer = 0;
-const bottle = (id: string) =>
-  '<img alt="" src="' +
-  (bottles[id] ||
-    "./assets/potion_bottles/" + find(potions, id).bottle + ".png") +
-  '">';
-const item = (id: string) => img(find(I, id).icon);
+
+function portrait(x: { id: string; name: string; icon: string }) {
+  return (
+    '<img data-id="' +
+    x.id +
+    '" alt="' +
+    x.name +
+    '" title="' +
+    x.name +
+    '" src="./' +
+    x.icon +
+    '">'
+  );
+}
+function bottle(id: string) {
+  const p = find(potions, id);
+  return (
+    '<img data-id="' +
+    p.id +
+    '" alt="' +
+    p.name +
+    '" src="' +
+    (bottles[id] || bottlePath(p.bottle)) +
+    '">'
+  );
+}
+const item = (id: string) => portrait(find(I, id));
 const target = () => find(P, find(Q, s.active)?.potionId);
 const endingText =
   "전설의 마법 약사 탄생! 수많은 물약을 제조하고도 공방은 무사했습니다. 이것은 마법계의 매우 놀라운 업적입니다.";
@@ -84,7 +116,7 @@ function grid() {
     '<div class="grid">' +
     I.map((x) =>
       btn(
-        img(x.icon) +
+        portrait(x) +
           "<small>" +
           x.name +
           "</small><b>× " +
@@ -107,7 +139,9 @@ function clues(id: string) {
     "<strong>" +
     p.name +
     "</strong><br>" +
-    p.clues.join(" · ") +
+    '<div class="hints">단서 · ' +
+    p.clues.map(clueText).join(" / ") +
+    "</div>" +
     "</div>"
   );
 }
@@ -176,11 +210,11 @@ function view(): [string, string] {
           "</div>" +
           (q
             ? "<footer>" +
-              img(find(C, q.customerId).icon) +
+              portrait(find(C, q.customerId)) +
               "의뢰 완료! " +
               q.completionDialogue +
               "<br>선물 " +
-              t.gifts.map(item).join("") +
+              t.gifts.map((id) => item(id) + find(I, id).name).join(" · ") +
               "</footer>"
             : "") +
           btn("확인", "home", "green"),
@@ -218,7 +252,7 @@ function view(): [string, string] {
               const z = find(Q, id),
                 x = find(C, z.customerId);
               return btn(
-                img(x.icon) +
+                portrait(x) +
                   "<small>" +
                   (s.active === id ? "★ " : "") +
                   x.name +
@@ -229,7 +263,7 @@ function view(): [string, string] {
             })
             .join("") +
           "</div><footer>" +
-          img(c.icon) +
+          portrait(c) +
           "<b>" +
           c.name +
           "</b><br>" +
@@ -276,6 +310,7 @@ function view(): [string, string] {
           "회<p>이 브라우저에 자동 저장돼요. 기기를 옮기거나 기록을 지우기 전에 파일로 보관하세요.</p>" +
           btn("내보내기", "export") +
           btn("불러오기", "import") +
+          btn("인트로 다시 보기", "story") +
           '<input type="file" hidden accept=".json">' +
           (s.ended ? btn("엔딩 다시 보기", "end") : ""),
       ];
@@ -328,6 +363,11 @@ async function run(a: string) {
   if (busy || !a) return;
   busy = true;
   try {
+    if (a === "story") {
+      render("");
+      await intro();
+      return;
+    }
     fx("tap");
     if (a === "home") {
       if (page === "busy" || page === "bonus") return;
@@ -523,8 +563,10 @@ dialog.onpointercancel = () => {
   drag = null;
 };
 async function boot() {
+  const first = needsIntro();
   await init();
   await paint();
+  if (first && !s.result && earned(s) === s.used && !ending(s)) await intro();
   home();
   if (ending(s) && !s.ended && !s.result) {
     await change((x) => (x.ended = true));
